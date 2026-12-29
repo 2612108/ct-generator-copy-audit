@@ -1,0 +1,5759 @@
+{
+ "n_unnamed": 875,
+ "M": 135,
+ "U": 270,
+ "N": 211,
+ "cohort": [
+  {
+   "id": "LIDC-IDRI-0024",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0024_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0002",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-10321",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/10321/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0004",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-10442",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/10442/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0036",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0036_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.7402340173721313,
+      0.7402340173721313,
+      1.3330078125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0005",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-10504",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/10504/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0016",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-12133",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/12133/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0037",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0037_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      2.75390625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0018",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0031",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-12556",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/12556/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0039",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0039_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.8164060115814209,
+      0.8164060115814209,
+      1.3720703125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0035",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-12568",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/12568/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0038",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-12836",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/12836/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0042",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0042_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.40234375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0044",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-13473",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/13473/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0045",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0046",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0046_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0047",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-14009",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/14009/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0051",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-14348",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/14348/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0048",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0048_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.9492189884185791,
+      0.9492189884185791,
+      1.4501953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0054",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-14500",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/14500/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0058",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0050",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0050_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.71484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0059",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-14548",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/14548/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0061",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-16421",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/16421/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0057",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0057_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.7304689884185791,
+      0.7304689884185791,
+      1.1962890625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0065",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-16433",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/16433/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0069",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-17761",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/False_Positive/17761/LDCT.nrrd",
+   "nav_class": "False_Positive",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0060",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0060_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.24609375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0073",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0074",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-17809",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/17809/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0067",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0067_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      1.19140625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0077",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-18267",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/18267/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0078",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-18550",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/18550/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0070",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0070_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0093",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0101",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-19036",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/19036/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0076",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0076_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.7871090173721313,
+      0.7871090173721313,
+      1.4501953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0105",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-19099",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/19099/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0106",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-19255",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/19255/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0082",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0082_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.181640625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0117",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-20159",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/20159/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0119",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0107",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0107_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6439999938011169,
+      0.6439999938011169,
+      2.125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0120",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-21555",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/21555/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0122",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-21751",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/21751/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0108",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0108_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.79296875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0133",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-21916",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/21916/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0135",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-22369",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/22369/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0110",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0110_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.73046875,
+      0.73046875,
+      2.9296875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0141",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0145",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-23678",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/23678/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0116",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0116_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.9765620231628418,
+      0.9765620231628418,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0147",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-23680",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/23680/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0148",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-24082",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/False_Positive/24082/LDCT.nrrd",
+   "nav_class": "False_Positive",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0118",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0118_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.8828120231628418,
+      0.8828120231628418,
+      1.2939453125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0149",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0156",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-25185",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/25185/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0126",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0126_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.67578125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0162",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-26930",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/26930/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0164",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-26943",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/False_Positive/26943/LDCT.nrrd",
+   "nav_class": "False_Positive",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0134",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0134_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7049999833106995,
+      0.7049999833106995,
+      2.765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0169",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-27893",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/27893/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0170",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0138",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0138_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.8789060115814209,
+      0.8789060115814209,
+      1.3330078125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0171",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-28278",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/28278/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0173",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-28305",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/28305/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0152",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0152_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.63671875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0177",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-29157",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/29157/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0178",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0153",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0153_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.8984379768371582,
+      0.8984379768371582,
+      2.71484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0184",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-29449",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/29449/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0189",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-29684",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/29684/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0155",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0155_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      1.162109375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0196",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-30013",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/30013/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0197",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-30305",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/30305/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0157",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0157_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.8203120231628418,
+      0.8203120231628418,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0198",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0199",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-30470",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/30470/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0166",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0166_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0200",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-31196",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/31196/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0201",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-32296",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/32296/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0190",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0190_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.48046875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0205",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0207",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-32887",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/32887/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0191",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0191_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.8984379768371582,
+      0.8984379768371582,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0212",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-33442",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/33442/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0213",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-33557",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/33557/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0192",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0192_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.859375,
+      0.859375,
+      1.201171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0214",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-33675",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/33675/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0216",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0193",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0193_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.48046875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0220",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-34388",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/34388/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0224",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-35173",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/35173/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0223",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0223_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      1.162109375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0236",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-35394",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/35394/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0244",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-35535",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/35535/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0229",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0229_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7617189884185791,
+      0.7617189884185791,
+      2.75390625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0249",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0253",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-35576",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/35576/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0230",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0230_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.20703125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0255",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-36170",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/36170/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0256",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-36467",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/36467/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0235",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0235_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.71484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0265",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0269",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-36603",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/36603/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0237",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0237_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.8203120231628418,
+      0.8203120231628418,
+      2.7734375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0270",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-37257",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/37257/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0271",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-37377",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/37377/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0239",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0239_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.98828125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0275",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-37465",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/37465/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0276",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0248",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0248_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.9765620231628418,
+      0.9765620231628418,
+      2.28515625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0277",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-37525",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/False_Positive/37525/LDCT.nrrd",
+   "nav_class": "False_Positive",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0282",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-37795",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/37795/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0252",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0252_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.859375,
+      0.859375,
+      2.890625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0288",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-38421",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/38421/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0290",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0257",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0257_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0297",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-39095",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/39095/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0307",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-40057",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/40057/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0258",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0258_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0309",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-40739",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/40739/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0310",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-41672",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/41672/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0263",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0263_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.67578125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0312",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0315",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-41715",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/41715/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0273",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0273_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0317",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-41795",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/41795/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0321",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-41837",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/41837/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0274",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0274_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.859375,
+      0.859375,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0331",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0334",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-42106",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/42106/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0292",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0292_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.6103515625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0335",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-42999",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/42999/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0345",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-43092",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/43092/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0296",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0296_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.765625,
+      0.765625,
+      2.8359375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0346",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44219",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/44219/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0351",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0298",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0298_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.64453125,
+      0.64453125,
+      0.8489583134651184
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0352",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44476",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/44476/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0355",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44548",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/44548/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0302",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0302_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.574951171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0363",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44714",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/44714/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0376",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44729",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/44729/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0316",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0316_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.72265625,
+      0.72265625,
+      1.4132716655731201
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0379",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0381",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-44836",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/44836/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0320",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0320_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421875,
+      0.7421875,
+      2.6719021797180176
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0384",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-45011",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/45011/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0386",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-45550",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/45550/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0322",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0322_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0389",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0392",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-45741",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/45741/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0327",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0327_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.621337890625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0393",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-45980",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/45980/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0398",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-46923",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/46923/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0330",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0330_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.53125,
+      0.53125,
+      2.08984375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0400",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-46962",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/46962/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0402",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0332",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0332_1_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6445310115814209,
+      0.6445310115814209,
+      1.5234375
+     ]
+    },
+    {
+     "file": "LIDC-IDRI-0332_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6445310115814209,
+      0.6445310115814209,
+      2.8280818462371826
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0407",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-47006",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/47006/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0411",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-47270",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/47270/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0333",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0333_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5859379768371582,
+      0.5859379768371582,
+      1.73828125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0416",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-47538",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/47538/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0422",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0336",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0336_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6972659826278687,
+      0.6972659826278687,
+      2.51953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0424",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-48021",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/48021/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0426",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-48219",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/48219/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0340",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0340_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.6852213740348816
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0438",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-50358",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/50358/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0439",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-50450",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/50450/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0342",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0342_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6640620231628418,
+      0.6640620231628418,
+      2.4609375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0441",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0442",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-51361",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/51361/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0343",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0343_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5957030057907104,
+      0.5957030057907104,
+      2.5390625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0444",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-51553",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/51553/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0450",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-52367",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/52367/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0370",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0370_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      0.548095703125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0453",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0455",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-52482",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/52482/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0371",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0371_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      0.57861328125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0467",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-53900",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/53900/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0471",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-54763",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/54763/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0377",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0377_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.6640620231628418,
+      0.6640620231628418,
+      1.259765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0479",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-55072",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/55072/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0480",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0382",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0382_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6069999933242798,
+      0.6069999933242798,
+      2.484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0484",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-55263",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/55263/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0485",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-56282",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/56282/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0383",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0383_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.3046875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0486",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-57634",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/57634/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0491",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-58026",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/58026/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0385",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0385_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.6445310115814209,
+      0.6445310115814209,
+      0.7242838740348816
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0492",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0496",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-58240",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/58240/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0391",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0391_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.71484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0497",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-59572",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/59572/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0500",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-59894",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/59894/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0394",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0394_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.5253909826278687,
+      0.5253909826278687,
+      1.19140625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0504",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0512",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-60565",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/60565/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0395",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0395_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6620000004768372,
+      0.6620000004768372,
+      3.0234375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0521",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-60836",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/60836/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0523",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-61169",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/61169/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0397",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0397_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.5859379768371582,
+      0.5859379768371582,
+      0.567626953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0526",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-61205",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/61205/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0535",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0401",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0401_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7617189884185791,
+      0.7617189884185791,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0537",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-62342",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/62342/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0540",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-63008",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/63008/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0404",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0404_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.802734375,
+      0.802734375,
+      0.91796875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0545",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-63673",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/63673/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0546",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0417",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0417_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6738280057907104,
+      0.6738280057907104,
+      2.34375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0552",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-63915",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/63915/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0554",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-63925",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/63925/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0420",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0420_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6640625,
+      0.6640625,
+      2.6015889644622803
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0557",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-64460",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/64460/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0560",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-66749",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/66749/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0440",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0440_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.606689453125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0570",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0572",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-67694",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/67694/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0447",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0447_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5488280057907104,
+      0.5488280057907104,
+      1.572265625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0573",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-67767",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/67767/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0579",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-67937",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/67937/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0448",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0448_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.65673828125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0580",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-68394",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/68394/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0588",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0449",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0449_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7139999866485596,
+      0.7139999866485596,
+      2.71875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0604",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-69401",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/69401/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0606",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-69431",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/69431/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0451",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0451_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.68359375,
+      0.68359375,
+      2.531275749206543
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0609",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-69635",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/69635/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0612",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0457",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0457_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.68359375,
+      0.68359375,
+      2.5171704292297363
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0619",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-70350",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/70350/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0620",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-70669",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/70669/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0463",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0463_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.6640625,
+      0.6640625,
+      0.6713007688522339
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0621",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-70868",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/70868/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0626",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-71451",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/71451/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0470",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0470_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.2109375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0628",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0632",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-71869",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/71869/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0476",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0476_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.7617189884185791,
+      0.7617189884185791,
+      1.201171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0633",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-71907",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/71907/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0634",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-72063",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/72063/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0481",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0481_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.60546875,
+      0.60546875,
+      1.01171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0636",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0640",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-72091",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/72091/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0483",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0483_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.357421875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0643",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-72732",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/72732/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0650",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-73268",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/73268/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0487",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0487_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.4609375,
+      0.4609375,
+      0.6854286193847656
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0655",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-73418",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/73418/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0662",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0494",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0494_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5859379768371582,
+      0.5859379768371582,
+      2.40234375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0666",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-73535",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/73535/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0667",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-73894",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/73894/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0499",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0499_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.56640625,
+      0.56640625,
+      2.859375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0673",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-74110",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/74110/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0675",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0505",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0505_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.72265625,
+      0.72265625,
+      2.545295238494873
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0681",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-74327",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/74327/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0684",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-74349",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/74349/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0517",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0517_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6640620231628418,
+      0.6640620231628418,
+      2.3828125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0686",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-74641",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/74641/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0690",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-75172",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/75172/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0518",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0518_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.8769999742507935,
+      0.8769999742507935,
+      2.8828125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0692",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0695",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-75178",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/75178/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0527",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0527_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.73046875,
+      0.73046875,
+      3.0234375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0699",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-75388",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/75388/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0704",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-75951",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/75951/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0547",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0547_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.0546875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0712",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-76418",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/76418/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0718",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0550",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0550_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7889999747276306,
+      0.7889999747276306,
+      2.6953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0720",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-76567",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/76567/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0727",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-77092",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/77092/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0556",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0556_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.8046875,
+      0.8046875,
+      1.09375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0732",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-77529",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/77529/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0740",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0559",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0559_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.71484375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0743",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78358",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/78358/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0747",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78375",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/78375/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0562",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0562_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.61328125,
+      0.61328125,
+      1.09375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0751",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78470",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/78470/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0756",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78482",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/78482/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0569",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0569_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      1.3851468563079834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0768",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0771",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78541",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/78541/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0575",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0575_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      0.5891926884651184
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0772",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78678",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/78678/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0773",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-78764",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/78764/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0578",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0578_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.78125,
+      0.78125,
+      2.51953125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0774",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0775",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-79245",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/79245/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0582",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0582_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.65625,
+      0.65625,
+      0.7328252792358398
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0778",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-79567",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/79567/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0779",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-79791",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/79791/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0584",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0584_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.59375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0781",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-79889",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/79889/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0782",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0590",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0590_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.6103515625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0786",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-79927",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/79927/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0790",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-80282",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/80282/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0594",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0594_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.59375,
+      0.59375,
+      1.19140625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0791",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-80326",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/80326/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0792",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0599",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0599_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.55859375,
+      0.55859375,
+      0.623448371887207
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0794",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-80683",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/80683/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0798",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-80706",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/80706/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0600",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0600_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.09375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0799",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-81602",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/81602/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0800",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-82183",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/82183/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0601",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0601_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.671875,
+      0.671875,
+      1.1171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0802",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0805",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-82263",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/82263/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0607",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0607_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      2.328125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0806",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-82602",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/82602/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0807",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-82927",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/82927/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0611",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0611_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.623046875,
+      0.623046875,
+      2.15625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0811",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-83636",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/83636/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0812",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0617",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0617_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.662109375,
+      0.662109375,
+      1.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0820",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-84022",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/84022/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0822",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-84275",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/84275/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0638",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0638_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6054689884185791,
+      0.6054689884185791,
+      2.1875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0823",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-85179",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/85179/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0826",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0641",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0641_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6445310115814209,
+      0.6445310115814209,
+      2.4375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0833",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-86381",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/86381/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0836",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-86526",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/86526/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0647",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0647_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      0.633544921875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0838",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-86682",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/86682/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0842",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-87064",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/87064/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0652",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0652_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.6835939884185791,
+      0.6835939884185791,
+      2.796875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0844",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0849",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-87321",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/87321/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0656",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0656_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.3671875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0850",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-87871",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/87871/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0855",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-88135",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/88135/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0657",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0657_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.6722005009651184
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0859",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0863",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-88472",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/88472/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0659",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0659_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.6640625,
+      0.6640625,
+      1.3499908447265625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0868",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-88502",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/88502/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0872",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-88672",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/88672/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0661",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0661_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.7910159826278687,
+      0.7910159826278687,
+      1.171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0875",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-89417",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/89417/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0881",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0669",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0669_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.5517578125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0882",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-89529",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/89529/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0885",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-89902",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/89902/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0670",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0670_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.60546875,
+      0.60546875,
+      2.418733596801758
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0886",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-90478",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/90478/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0887",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0674",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0674_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.5859375,
+      0.5859375,
+      0.9765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0888",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-90541",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/90541/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0889",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-91082",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/91082/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0676",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0676_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.625,
+      0.625,
+      0.548095703125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0902",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-91161",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/91161/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0903",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-91392",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/91392/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0685",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0685_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.628000020980835,
+      0.628000020980835,
+      2.71875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0914",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0915",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-92058",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/92058/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0687",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0687_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      2.578125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0917",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-92700",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/92700/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0919",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93214",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/93214/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0698",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0698_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.5871438980102539
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0921",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93427",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/93427/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0923",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0706",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0706_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.58984375,
+      0.58984375,
+      5.0390625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0928",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93499",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/93499/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0929",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93544",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/93544/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0708",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0708_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.59765625
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0933",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93593",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/93593/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0935",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0710",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0710_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      512
+     ],
+     "spacing": [
+      0.6640620231628418,
+      0.6640620231628418,
+      0.574951171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0938",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-93893",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/93893/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0940",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-94537",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/94537/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0713",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0713_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.66796875,
+      0.66796875,
+      2.71875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0941",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-94591",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/94591/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0945",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-95035",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/95035/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0719",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0719_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5703125,
+      0.5703125,
+      2.203125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0947",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0951",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-96204",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/96204/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0721",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0721_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.7617189884185791,
+      0.7617189884185791,
+      2.36328125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0957",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-96307",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/False_Positive/96307/LDCT.nrrd",
+   "nav_class": "False_Positive",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-0961",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-96497",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/96497/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0724",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0724_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      128
+     ],
+     "spacing": [
+      0.5860000252723694,
+      0.5860000252723694,
+      2.859375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0966",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0973",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-96522",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/96522/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0731",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0731_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      384
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      0.68359375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0989",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-96847",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/96847/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0990",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-97185",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Benign_Nodules/97185/LDCT.nrrd",
+   "nav_class": "Benign_Nodules",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0735",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0735_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.578125,
+      0.578125,
+      1.09375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-0994",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-97479",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/97479/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0995",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "LIDC-IDRI-0754",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0754_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.703125,
+      0.703125,
+      1.171875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-1001",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-99159",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Control/99159/LDCT.nrrd",
+   "nav_class": "Control",
+   "reader_subset": true
+  },
+  {
+   "id": "LIDC-IDRI-1002",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-99476",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/99476/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-0762",
+   "group": "M",
+   "source": "lidc",
+   "nv_masks": [
+    {
+     "file": "LIDC-IDRI-0762_0_label_wbdm.nii.gz",
+     "dim": [
+      512,
+      512,
+      256
+     ],
+     "spacing": [
+      0.609375,
+      0.609375,
+      1.1767578125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LIDC-IDRI-1007",
+   "group": "U",
+   "source": "lidc"
+  },
+  {
+   "id": "NAV-99481",
+   "group": "N",
+   "source": "navarra",
+   "member": "LDCT_data/Lung_Cancer/99481/LDCT.nrrd",
+   "nav_class": "Lung_Cancer",
+   "reader_subset": false
+  },
+  {
+   "id": "LIDC-IDRI-1010",
+   "group": "U",
+   "source": "lidc"
+  }
+ ]
+}
